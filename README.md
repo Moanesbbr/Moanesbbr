@@ -97,11 +97,11 @@ suppliers with delivery, and run the shop (stock, point of sale, repair tickets,
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     2 hrs 43 mins         ███████████▒░░░░░░░░░░░░░   45.18 %
-Bash         41 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.50 %
-Other        33 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.29 %
-TypeScript   32 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.02 %
-Python       25 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.11 %
+Markdown     2 hrs 43 mins         ███████████▒░░░░░░░░░░░░░   45.03 %
+Bash         43 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.00 %
+Other        33 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.32 %
+TypeScript   32 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.99 %
+Python       25 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.09 %
 ```
 
 <!--END_SECTION:waka-->
