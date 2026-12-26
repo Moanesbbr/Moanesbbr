@@ -97,8 +97,11 @@ suppliers with delivery, and run the shop (stock, point of sale, repair tickets,
 <!--START_SECTION:waka-->
 
 ```txt
-Vue          8 mins                ████████████████████████░   96.02 %
-TypeScript   0 secs                █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 %
+PHP          1 hr 54 mins          █████████████▓░░░░░░░░░░░   54.59 %
+Other        47 mins               █████▓░░░░░░░░░░░░░░░░░░░   22.71 %
+TypeScript   25 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.23 %
+Text         11 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.50 %
+Vue          8 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   04.11 %
 ```
 
 <!--END_SECTION:waka-->
