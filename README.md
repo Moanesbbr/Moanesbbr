@@ -97,9 +97,7 @@ suppliers with delivery, and run the shop (stock, point of sale, repair tickets,
 <!--START_SECTION:waka-->
 
 ```txt
-TypeScript   18 mins               ██████████▓░░░░░░░░░░░░░░   42.19 %
-Vue          17 mins               ██████████░░░░░░░░░░░░░░░   40.22 %
-JavaScript   7 mins                ████▒░░░░░░░░░░░░░░░░░░░░   17.59 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
